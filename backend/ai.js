@@ -29,7 +29,7 @@ async function generateAIResponse(userMessage, chatHistory) {
   // ======================================================================
   // REAL LLM INTEGRATION (Example using OpenAI):
   // ======================================================================
-  
+  /*
   const { OpenAI } = require('openai');
   const openai = new OpenAI({ apiKey: process.env.OPENAI_API_KEY });
   
@@ -46,6 +46,7 @@ async function generateAIResponse(userMessage, chatHistory) {
   } catch (error) {
     throw new Error("LLM API failure");
   }
+  */
   
 
   // ======================================================================
